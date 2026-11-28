@@ -7,8 +7,6 @@ authors:
     given-names: Alec
     orcid: "https://orcid.org/0000-0001-8660-2173"
     affiliation: "Baden-Wuerttemberg Cooperative State University (DHBW) Ravensburg"
-license:
-  - MIT
-  - CC-BY-4.0
+license: MIT
 repository-code: "https://github.com/alec85/doerner-psi-island"
-version: 1.1.0
+version: 1.1.1
